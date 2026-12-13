@@ -1,4 +1,4 @@
-# mp3-transpose-pyqt
+# mp3transpose-pyqt
 
 A small PyQt6 desktop app for transposing (pitch-shifting) many MP3 files at once
 by a chosen number of semitones, up or down, without changing their tempo.
@@ -41,20 +41,20 @@ the app to `~/.local/bin/mp3-transposer` and adds **MP3 Transposer** to your
 applications menu:
 
 ```bash
-git clone https://github.com/fkol-k4/mp3-transpose-pyqt.git
-cd mp3-transpose-pyqt
+git clone https://github.com/fkol-k4/mp3transpose-pyqt.git
+cd mp3transpose-pyqt
 sh install.sh
 ```
 
 Or run it straight from the folder without installing:
 
 ```bash
-chmod +x mp3-transpose-pyqt.py
-./mp3-transpose-pyqt.py
+chmod +x mp3transpose-pyqt.py
+./mp3transpose-pyqt.py
 ```
 
 You can also pass files or folders on the command line:
-`./mp3-transpose-pyqt.py ~/Music/Songs`.
+`./mp3transpose-pyqt.py ~/Music/Songs`.
 
 ## Usage
 

@@ -37,7 +37,7 @@ sudo apt install python3-pyqt6 ffmpeg rubberband-cli
 ## Installation
 
 Clone the repository and run the installer. It installs the packages above, copies
-the app to `~/.local/bin/mp3-transposer` and adds **MP3 Transposer** to your
+the app to `~/.local/bin/mp3transpose-pyqt` and adds **MP3 Transposer** to your
 applications menu:
 
 ```bash

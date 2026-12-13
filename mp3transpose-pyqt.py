@@ -562,7 +562,7 @@ class MainWindow(QMainWindow):
 def main():
     app = QApplication(sys.argv)
     app.setApplicationName(APP_NAME)
-    app.setDesktopFileName("mp3-transposer")
+    app.setDesktopFileName("mp3transpose-pyqt")
     w = MainWindow()
     w.show()
     if len(sys.argv) > 1:

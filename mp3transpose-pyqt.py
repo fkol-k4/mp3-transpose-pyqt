@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-#   File: mp3-transpose-pyqt.py
+#   File: mp3transpose-pyqt.py
 #   Type: Python 3 script
 #   Bulk pitch-shift (transpose) MP3 files by semitones through a PyQt6 GUI.
 

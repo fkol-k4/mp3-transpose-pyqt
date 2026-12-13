@@ -7,7 +7,7 @@ echo "Installing required Debian packages (needs sudo)..."
 sudo apt install -y python3-pyqt6 ffmpeg rubberband-cli
 
 mkdir -p "$HOME/.local/bin" "$HOME/.local/share/applications"
-install -m 755 mp3-transpose-pyqt.py "$HOME/.local/bin/mp3-transposer"
+install -m 755 mp3transpose-pyqt.py "$HOME/.local/bin/mp3-transposer"
 
 cat > "$HOME/.local/share/applications/mp3-transposer.desktop" <<EOF
 [Desktop Entry]
